@@ -3,14 +3,14 @@
 
 2. Open Docker Quickstart Terminal
 
-3. Download swe_cluster.zip from the slack chat or from the carina account (click the 'Get access' button).
+3. Download cs373_idb.zip from the slack chat or from the carina account (click the 'Get access' button).
    This directory has secret keys to access the actual server, so don't commit it.
 
-4. Unzip swe_cluster.zip and move it to ~/swe_cluster:
+4. Unzip cs373_idb.zip and move it to ~/carina_creds:
 
    ```
-   unzip swe_cluster.zip
-   mv swe_cluster ~/swe_cluster
+   unzip cs373_idb.zip
+   mv cs373_idb ~/carina_creds
    ```
 5. Clone this repo and cd into it
 
@@ -39,3 +39,11 @@ Python exceptions should be logged in the terminal that you ran run_local.sh
    ./push_to_prod.sh
    ```
 3. Open up dudecarry.me! :-)
+
+### Skipping push to docker-hub
+
+If you haven't changed the code at all and want to skip the step of pushing to docker-hub, run the script with a -s flag to speed it up.
+
+```
+./push_to_prod.sh -s
+```
