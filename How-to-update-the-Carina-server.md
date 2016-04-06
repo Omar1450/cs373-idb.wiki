@@ -21,6 +21,8 @@
    ```
    ./run_local.sh
    ```
+2. Use the username and password mentioned in Slack for mysql if prompted.
+
 2. Look for the ip address it prints and open that in your browser. (You may have to scroll up to see it)
 
 ## Making changes
