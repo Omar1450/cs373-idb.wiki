@@ -51,6 +51,7 @@ If you haven't changed the code at all and want to skip the step of pushing to d
 
 If connecting to the actual server first run `source ~/carina_creds/docker.env`.
 
-* Python exceptions should be logged in the terminal if you ran `run_local.sh`
+* Python exceptions should be logged in the terminal if you ran locally with `run_local.sh`
 * Run `docker ps -a` to list containers.
+* View logs with `logs <container name or id>`
 * ssh into containers with `docker exec -it <container name or id> bash`
