@@ -29,9 +29,6 @@
 
 As long as run_local.sh is running, you can now change anything in the app/ directory with your favorite editor and it should automatically update the website locally.
 
-## Debugging
-Python exceptions should be logged in the terminal that you ran run_local.sh
-
 # Deploying to Server
 
 1. Make sure the website runs locally
@@ -49,3 +46,11 @@ If you haven't changed the code at all and want to skip the step of pushing to d
 ```
 ./push_to_prod.sh -s
 ```
+
+#Debugging
+
+If connecting to the actual server first run `source ~/carina_creds/docker.env`.
+
+* Python exceptions should be logged in the terminal if you ran run_local.sh. 
+* Run docker ps -a to list containers.
+* sh into containers with `docker exec -it <container name or id> bash`
