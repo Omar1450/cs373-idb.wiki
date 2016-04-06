@@ -37,7 +37,7 @@ We have three models of data, this may change as development progresses
 
 ## Relationships
 
-(insert UML diagram here)
+![](http://www.yuml.me/328b7bd6)
 
 Summoner has a many-to-many relationship with Team because a summoner can be on multiple teams and a team can have multiple summoners.
 
